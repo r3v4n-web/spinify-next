@@ -40,6 +40,7 @@ lib/
 
 ## Catatan
 
+- Fitur: REC master (tombol REC atau G), BRAKE per deck (Z / M), meter FASE antar deck, layar penuh, dan dock mini (PLAY A, crossfader, PLAY B) di layar HP.
 - Audio baru aktif setelah pengguna menekan PLAY atau tombol lain (aturan browser).
 - Unggah lagu atau video: audio dari MP4/WebM/MOV diekstrak otomatis. Tombol SIMPAN WAV mengunduh hasilnya.
 - Semua Web Audio berjalan di sisi klien, jadi tidak ada API route atau server khusus.

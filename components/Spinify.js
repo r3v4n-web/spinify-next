@@ -24,6 +24,7 @@ export default function Spinify() {
           </div>
         </div>
         <canvas id="spec" aria-label="Spektrum master" />
+        <div className="tools" id="toolsMount" />
         <div className="status" id="status" role="status">Tekan PLAY untuk mengaktifkan audio.</div>
       </header>
 
@@ -51,15 +52,19 @@ export default function Spinify() {
             <li>Putar Deck A, lalu putar Deck B dan tekan <b>SYNC</b> agar tempo dan ketukannya menyatu.</li>
             <li>Turunkan <b>LOW</b> pada deck yang masuk, geser crossfader atau tekan <b>AUTO</b>, lalu naikkan LOW saat bagian drop.</li>
             <li>Seret platter untuk scratch. Platter hanya bisa memutar maju.</li>
+            <li>Pantau meter <b>FASE</b> di mixer: penanda hijau di tengah berarti ketukan kedua deck sejajar. Tekan <b>BRAKE</b> untuk berhenti ala turntable, dan <b>REC</b> untuk merekam mix.</li>
           </ol>
           <div className="keys">
             <span><kbd>Q</kbd> <kbd>W</kbd> <kbd>E</kbd> <kbd>R</kbd></span><span>Deck A: play, cue, sync, loop 4</span>
             <span><kbd>P</kbd> <kbd>O</kbd> <kbd>I</kbd> <kbd>U</kbd></span><span>Deck B: play, cue, sync, loop 4</span>
+            <span><kbd>Z</kbd> <kbd>M</kbd></span><span>Brake deck A / B</span>
+            <span><kbd>G</kbd></span><span>Mulai / simpan rekaman master</span>
             <span><kbd>←</kbd> <kbd>→</kbd></span><span>Crossfader</span>
             <span><kbd>1</kbd>–<kbd>8</kbd></span><span>Sample pad</span>
           </div>
         </div>
       </section>
+      <div className="dock" id="dockMount" />
     </div>
     </>
   );
