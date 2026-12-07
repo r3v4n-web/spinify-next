@@ -24,7 +24,7 @@ Perlu Node.js 18.17 atau lebih baru.
 app/
   layout.js        font, judul, viewport
   page.js          halaman utama
-  globals.css      seluruh tampilan (tema kuning kecoklatan)
+  globals.css      seluruh tampilan (tema Fluent ala Windows 11)
 components/
   Spinify.js       komponen klien: kerangka halaman + memanggil mesin
 lib/
